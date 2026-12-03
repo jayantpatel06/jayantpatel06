@@ -1,3 +1,6 @@
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=jayantpatel06&theme=0)](https://git-wrapped.com/profiles/jayantpatel06)
+
 ## Hey there! 
 
 I build real-world web apps and software, leveraging LLMs and modern AI tools to accelerate the development.
