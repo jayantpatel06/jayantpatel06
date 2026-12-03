@@ -106,97 +106,167 @@
   </a>
 </p>
 
-```aura width=160 height=44 link="https://linkedin.com/in/jayantpatel06" inline align=center
-<div style={{ display: 'flex', width: 160, height: 44, alignItems: 'center', justifyContent: 'center' }}>
-  <div style={{ display: 'flex', width: 152, height: 44, alignItems: 'center', justifyContent: 'center', background: '#000000', borderRadius: 22, position: 'relative', gap: 7 }}>
-    <svg width="152" height="44" viewBox="0 0 152 44" style={{ position: 'absolute', top: 0, left: 0 }}>
-      <defs>
-        <linearGradient id="smb-grad-LinkedIn" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#38bdf8" />
-          <stop offset="30%" stopColor="#000000" />
-          <stop offset="60%" stopColor="#7dd3fc" />
-          <stop offset="80%" stopColor="#000000" />
-          <stop offset="100%" stopColor="#0ea5e9" />
-          <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="4s" repeatCount="indefinite" />
-        </linearGradient>
-      </defs>
-      <rect x="1.25" y="1.25" width="149.5" height="41.5" rx="20.75" ry="20.75" fill="none" stroke="url(#smb-grad-LinkedIn)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-      <rect x="0.25" y="0.25" width="151.5" height="43.5" rx="21.75" ry="21.75" fill="none" stroke="#AAAAAA" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-    <img src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMEE2NkMyIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iIzBBNjZDMiIvPjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik03LjUgMTlINC44di05aDIuN3Y5ek02LjE1IDguODVhMS41NyAxLjU3IDAgMSAxIDAtMy4xNCAxLjU3IDEuNTcgMCAwIDEgMCAzLjE0ek0xOS41IDE5aC0yLjd2LTQuNGMwLTEuMDUtLjAyLTIuNC0xLjQ2LTIuNC0xLjQ2IDAtMS42OSAxLjE0LTEuNjkgMi4zMlYxOUgxMXYtOWgyLjU5djEuMjNoLjA0Yy4zNi0uNjggMS4yNC0xLjQgMi41NS0xLjQgMi43MyAwIDMuMjMgMS44IDMuMjMgNC4xM1YxOXoiLz48L3N2Zz4=" width={18} height={18} />
-    <span style={{ color: '#f5f5f5', fontSize: 14, fontWeight: 600 }}>LinkedIn</span>
-  </div>
+<!-- SOCIALS_START -->
+```aura width=138 height=44 link="https://linkedin.com/in/jayantpatel06" inline align=center
+<div style={{ display: 'flex', width: 138, height: 44, alignItems: 'center', justifyContent: 'center', background: '#000000', borderRadius: 22, position: 'relative', gap: 7 }}>
+  <svg width="138" height="44" viewBox="0 0 138 44" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <linearGradient id="smb-grad-LinkedIn" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#38bdf8" />
+        <stop offset="30%" stopColor="#082032" />
+        <stop offset="60%" stopColor="#7dd3fc" />
+        <stop offset="80%" stopColor="#082032" />
+        <stop offset="100%" stopColor="#0ea5e9" />
+        <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="4s" repeatCount="indefinite" />
+      </linearGradient>
+    </defs>
+    <rect x="1.25" y="1.25" width="135.5" height="41.5" rx="20.75" ry="20.75" fill="none" stroke="url(#smb-grad-LinkedIn)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <rect x="0.25" y="0.25" width="137.5" height="43.5" rx="21.75" ry="21.75" fill="none" stroke="#AAAAAA" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+  <img src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMEE2NkMyIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iIzBBNjZDMiIvPjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik03LjUgMTlINC44di05aDIuN3Y5ek02LjE1IDguODVhMS41NyAxLjU3IDAgMSAxIDAtMy4xNCAxLjU3IDEuNTcgMCAwIDEgMCAzLjE0ek0xOS41IDE5aC0yLjd2LTQuNGMwLTEuMDUtLjAyLTIuNC0xLjQ2LTIuNC0xLjQ2IDAtMS42OSAxLjE0LTEuNjkgMi4zMlYxOUgxMXYtOWgyLjU5djEuMjNoLjA0Yy4zNi0uNjggMS4yNC0xLjQgMi41NS0xLjQgMi43MyAwIDMuMjMgMS44IDMuMjMgNC4xM1YxOXoiLz48L3N2Zz4=" width={18} height={18} />
+  <span style={{ color: '#f5f5f5', fontSize: 14, fontWeight: 600 }}>LinkedIn</span>
 </div>
 ```
+```aura width=138 height=44 link="https://leetcode.com/u/jayantpatel06" inline align=center
+<div style={{ display: 'flex', width: 138, height: 44, alignItems: 'center', justifyContent: 'center', background: '#000000', borderRadius: 22, position: 'relative', gap: 7 }}>
+  <svg width="138" height="44" viewBox="0 0 138 44" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <linearGradient id="smb-grad-LeetCode" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#ffa116" />
+        <stop offset="30%" stopColor="#2a1903" />
+        <stop offset="60%" stopColor="#fcd34d" />
+        <stop offset="80%" stopColor="#2a1903" />
+        <stop offset="100%" stopColor="#f59e0b" />
+        <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="4s" begin="0.5s" repeatCount="indefinite" />
+      </linearGradient>
+    </defs>
+    <rect x="1.25" y="1.25" width="135.5" height="41.5" rx="20.75" ry="20.75" fill="none" stroke="url(#smb-grad-LeetCode)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <rect x="0.25" y="0.25" width="137.5" height="43.5" rx="21.75" ry="21.75" fill="none" stroke="#AAAAAA" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+  <img src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSJub25lIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTEzLjQ4MyAwYTEuMzc0IDEuMzc0IDAgMCAwLS45NjEuNDM4TDcuMTE2IDYuMjI2bC0zLjg1NCA0LjEyNmE1LjI2NiA1LjI2NiAwIDAgMC0xLjIwOSAyLjEwNCA1LjM1IDUuMzUgMCAwIDAtLjEyNS41MTMgNS41MjcgNS41MjcgMCAwIDAgLjA2MiAyLjM2MiA1LjgzIDUuODMgMCAwIDAgLjM0OSAxLjAxNyA1LjkzOCA1LjkzOCAwIDAgMCAxLjI3MSAxLjgxOGw0LjI3NyA0LjE5My4wMzkuMDM4YzIuMjQ4IDIuMTY1IDUuODUyIDIuMTMzIDguMDYzLS4wNzRsMi4zOTYtMi4zOTJjLjU0LS41NC41NC0xLjQxNC4wMDMtMS45NTVhMS4zNzggMS4zNzggMCAwIDAtMS45NTEtLjAwM2wtMi4zOTYgMi4zOTJhMy4wMjEgMy4wMjEgMCAwIDEtNC4yMDUuMDM4bC0uMDItLjAxOS00LjI3Ni00LjE5M2MtLjY1Mi0uNjQtLjk3Mi0xLjQ2OS0uOTQ4LTIuMjYzYTIuNjggMi42OCAwIDAgMSAuMDY2LS41MjMgMi41NDUgMi41NDUgMCAwIDEgLjYxOS0xLjE2NEw5LjEzIDguMTE0YzEuMDU4LTEuMTM0IDMuMjA0LTEuMjcgNC40My0uMjc4bDMuNTAxIDIuODMxYy41OTMuNDggMS40NjEuMzg3IDEuOTQtLjIwN2ExLjM4NCAxLjM4NCAwIDAgMC0uMjA3LTEuOTQzbC0zLjUtMi44MzFjLS44LS42NDctMS43NjYtMS4wNDUtMi43NzQtMS4yMDJsMi4wMTUtMi4xNThBMS4zODQgMS4zODQgMCAwIDAgMTMuNDgzIDB6bS0yLjg2NiAxMi44MTVhMS4zOCAxLjM4IDAgMCAwLTEuMzggMS4zODIgMS4zOCAxLjM4IDAgMCAwIDEuMzggMS4zODJIMjAuNzlhMS4zOCAxLjM4IDAgMCAwIDEuMzgtMS4zODIgMS4zOCAxLjM4IDAgMCAwLTEuMzgtMS4zODJ6IiBmaWxsPSIjRkZBMTE2Ii8+PC9zdmc+" width={18} height={18} />
+  <span style={{ color: '#f5f5f5', fontSize: 14, fontWeight: 600 }}>LeetCode</span>
+</div>
+```
+```aura width=138 height=44 link="https://chatnexus.me" inline align=center
+<div style={{ display: 'flex', width: 138, height: 44, alignItems: 'center', justifyContent: 'center', background: '#000000', borderRadius: 22, position: 'relative', gap: 7 }}>
+  <svg width="138" height="44" viewBox="0 0 138 44" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <linearGradient id="smb-grad-ChatNexus" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#7c6cff" />
+        <stop offset="30%" stopColor="#1b1442" />
+        <stop offset="60%" stopColor="#22d3ee" />
+        <stop offset="80%" stopColor="#1b1442" />
+        <stop offset="100%" stopColor="#a78bfa" />
+        <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="4s" begin="1s" repeatCount="indefinite" />
+      </linearGradient>
+    </defs>
+    <rect x="1.25" y="1.25" width="135.5" height="41.5" rx="20.75" ry="20.75" fill="none" stroke="url(#smb-grad-ChatNexus)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <rect x="0.25" y="0.25" width="137.5" height="43.5" rx="21.75" ry="21.75" fill="none" stroke="#AAAAAA" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+  <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTEyIDJDNi40NzcgMiAyIDYuMDMgMiAxMWMwIDIuMjEuODggNC4yNCAyLjM0IDUuODJMMyAyMWw0LjQ5LTEuNDhDOC44NyAyMC4xNSAxMC40IDIwLjUgMTIgMjAuNWM1LjUyMyAwIDEwLTQuMDMgMTAtOS41UzE3LjUyMyAyIDEyIDJ6IiBmaWxsPSIjN2M2Y2ZmIi8+PGNpcmNsZSBjeD0iOC41IiBjeT0iMTEiIHI9IjEuNCIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTEiIHI9IjEuNCIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjE1LjUiIGN5PSIxMSIgcj0iMS40IiBmaWxsPSIjZmZmZmZmIi8+PC9zdmc+" width={18} height={18} />
+  <span style={{ color: '#f5f5f5', fontSize: 14, fontWeight: 600 }}>ChatNexus</span>
+</div>
+```
+```aura width=138 height=44 link="https://instagram.com/_jayantpatel_" inline align=center
+<div style={{ display: 'flex', width: 138, height: 44, alignItems: 'center', justifyContent: 'center', background: '#000000', borderRadius: 22, position: 'relative', gap: 7 }}>
+  <svg width="138" height="44" viewBox="0 0 138 44" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <linearGradient id="smb-grad-Instagram" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#f472b6" />
+        <stop offset="30%" stopColor="#2e0a16" />
+        <stop offset="60%" stopColor="#fb7185" />
+        <stop offset="80%" stopColor="#2e0a16" />
+        <stop offset="100%" stopColor="#e4405f" />
+        <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="4s" begin="1.5s" repeatCount="indefinite" />
+      </linearGradient>
+    </defs>
+    <rect x="1.25" y="1.25" width="135.5" height="41.5" rx="20.75" ry="20.75" fill="none" stroke="url(#smb-grad-Instagram)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <rect x="0.25" y="0.25" width="137.5" height="43.5" rx="21.75" ry="21.75" fill="none" stroke="#AAAAAA" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+  <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJpZ0ciIHgxPSIwIiB5MT0iMjQiIHgyPSIyNCIgeTI9IjAiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmVkYTc1Ii8+PHN0b3Agb2Zmc2V0PSI0MCUiIHN0b3AtY29sb3I9IiNmYTdlMWUiLz48c3RvcCBvZmZzZXQ9IjcwJSIgc3RvcC1jb2xvcj0iI2Q2Mjk3NiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzk2MmZiZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgcng9IjYiIGZpbGw9InVybCgjaWdHKSIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjQuMiIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiLz48Y2lyY2xlIGN4PSIxNy4yIiBjeT0iNi44IiByPSIxLjMiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4=" width={18} height={18} />
+  <span style={{ color: '#f5f5f5', fontSize: 14, fontWeight: 600 }}>Instagram</span>
+</div>
+```
+<!-- SOCIALS_END -->
 
-```aura width=160 height=44 link="https://leetcode.com/u/jayantpatel06" inline align=center
-<div style={{ display: 'flex', width: 160, height: 44, alignItems: 'center', justifyContent: 'center' }}>
-  <div style={{ display: 'flex', width: 152, height: 44, alignItems: 'center', justifyContent: 'center', background: '#000000', borderRadius: 22, position: 'relative', gap: 7 }}>
-    <svg width="152" height="44" viewBox="0 0 152 44" style={{ position: 'absolute', top: 0, left: 0 }}>
-      <defs>
-        <linearGradient id="smb-grad-LeetCode" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#ffa116" />
-          <stop offset="30%" stopColor="#000000" />
-          <stop offset="60%" stopColor="#fcd34d" />
-          <stop offset="80%" stopColor="#000000" />
-          <stop offset="100%" stopColor="#f59e0b" />
-          <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="4s" begin="0.5s" repeatCount="indefinite" />
-        </linearGradient>
-      </defs>
-      <rect x="1.25" y="1.25" width="149.5" height="41.5" rx="20.75" ry="20.75" fill="none" stroke="url(#smb-grad-LeetCode)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-      <rect x="0.25" y="0.25" width="151.5" height="43.5" rx="21.75" ry="21.75" fill="none" stroke="#AAAAAA" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-    <img src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSJub25lIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTEzLjQ4MyAwYTEuMzc0IDEuMzc0IDAgMCAwLS45NjEuNDM4TDcuMTE2IDYuMjI2bC0zLjg1NCA0LjEyNmE1LjI2NiA1LjI2NiAwIDAgMC0xLjIwOSAyLjEwNCA1LjM1IDUuMzUgMCAwIDAtLjEyNS41MTMgNS41MjcgNS41MjcgMCAwIDAgLjA2MiAyLjM2MiA1LjgzIDUuODMgMCAwIDAgLjM0OSAxLjAxNyA1LjkzOCA1LjkzOCAwIDAgMCAxLjI3MSAxLjgxOGw0LjI3NyA0LjE5My4wMzkuMDM4YzIuMjQ4IDIuMTY1IDUuODUyIDIuMTMzIDguMDYzLS4wNzRsMi4zOTYtMi4zOTJjLjU0LS41NC41NC0xLjQxNC4wMDMtMS45NTVhMS4zNzggMS4zNzggMCAwIDAtMS45NTEtLjAwM2wtMi4zOTYgMi4zOTJhMy4wMjEgMy4wMjEgMCAwIDEtNC4yMDUuMDM4bC0uMDItLjAxOS00LjI3Ni00LjE5M2MtLjY1Mi0uNjQtLjk3Mi0xLjQ2OS0uOTQ4LTIuMjYzYTIuNjggMi42OCAwIDAgMSAuMDY2LS41MjMgMi41NDUgMi41NDUgMCAwIDEgLjYxOS0xLjE2NEw5LjEzIDguMTE0YzEuMDU4LTEuMTM0IDMuMjA0LTEuMjcgNC40My0uMjc4bDMuNTAxIDIuODMxYy41OTMuNDggMS40NjEuMzg3IDEuOTQtLjIwN2ExLjM4NCAxLjM4NCAwIDAgMC0uMjA3LTEuOTQzbC0zLjUtMi44MzFjLS44LS42NDctMS43NjYtMS4wNDUtMi43NzQtMS4yMDJsMi4wMTUtMi4xNThBMS4zODQgMS4zODQgMCAwIDAgMTMuNDgzIDB6bS0yLjg2NiAxMi44MTVhMS4zOCAxLjM4IDAgMCAwLTEuMzggMS4zODIgMS4zOCAxLjM4IDAgMCAwIDEuMzggMS4zODJIMjAuNzlhMS4zOCAxLjM4IDAgMCAwIDEuMzgtMS4zODIgMS4zOCAxLjM4IDAgMCAwLTEuMzgtMS4zODJ6IiBmaWxsPSIjRkZBMTE2Ii8+PC9zdmc+" width={18} height={18} />
-    <span style={{ color: '#f5f5f5', fontSize: 14, fontWeight: 600 }}>LeetCode</span>
-  </div>
+<!-- MOBILE_ICONS_START -->
+```aura width=44 height=44 inline align=center
+<div style={{ display: 'flex', width: 44, height: 44, alignItems: 'center', justifyContent: 'center', background: '#000000', borderRadius: 22, position: 'relative' }}>
+  <svg width="44" height="44" viewBox="0 0 44 44" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <linearGradient id="smb-m-LinkedIn" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#38bdf8" />
+        <stop offset="30%" stopColor="#082032" />
+        <stop offset="60%" stopColor="#7dd3fc" />
+        <stop offset="80%" stopColor="#082032" />
+        <stop offset="100%" stopColor="#0ea5e9" />
+        <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="4s" repeatCount="indefinite" />
+      </linearGradient>
+    </defs>
+    <rect x="1.25" y="1.25" width="41.5" height="41.5" rx="20.75" ry="20.75" fill="none" stroke="url(#smb-m-LinkedIn)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <rect x="0.25" y="0.25" width="43.5" height="43.5" rx="21.75" ry="21.75" fill="none" stroke="#AAAAAA" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+  <img src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMEE2NkMyIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iIzBBNjZDMiIvPjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik03LjUgMTlINC44di05aDIuN3Y5ek02LjE1IDguODVhMS41NyAxLjU3IDAgMSAxIDAtMy4xNCAxLjU3IDEuNTcgMCAwIDEgMCAzLjE0ek0xOS41IDE5aC0yLjd2LTQuNGMwLTEuMDUtLjAyLTIuNC0xLjQ2LTIuNC0xLjQ2IDAtMS42OSAxLjE0LTEuNjkgMi4zMlYxOUgxMXYtOWgyLjU5djEuMjNoLjA0Yy4zNi0uNjggMS4yNC0xLjQgMi41NS0xLjQgMi43MyAwIDMuMjMgMS44IDMuMjMgNC4xM1YxOXoiLz48L3N2Zz4=" width={20} height={20} />
 </div>
 ```
-
-```aura width=160 height=44 link="https://chatnexus.me" inline align=center
-<div style={{ display: 'flex', width: 160, height: 44, alignItems: 'center', justifyContent: 'center' }}>
-  <div style={{ display: 'flex', width: 152, height: 44, alignItems: 'center', justifyContent: 'center', background: '#000000', borderRadius: 22, position: 'relative', gap: 7 }}>
-    <svg width="152" height="44" viewBox="0 0 152 44" style={{ position: 'absolute', top: 0, left: 0 }}>
-      <defs>
-        <linearGradient id="smb-grad-ChatNexus" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#7c6cff" />
-          <stop offset="30%" stopColor="#000000" />
-          <stop offset="60%" stopColor="#22d3ee" />
-          <stop offset="80%" stopColor="#000000" />
-          <stop offset="100%" stopColor="#a78bfa" />
-          <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="4s" begin="1s" repeatCount="indefinite" />
-        </linearGradient>
-      </defs>
-      <rect x="1.25" y="1.25" width="149.5" height="41.5" rx="20.75" ry="20.75" fill="none" stroke="url(#smb-grad-ChatNexus)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-      <rect x="0.25" y="0.25" width="151.5" height="43.5" rx="21.75" ry="21.75" fill="none" stroke="#AAAAAA" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-    <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTEyIDJDNi40NzcgMiAyIDYuMDMgMiAxMWMwIDIuMjEuODggNC4yNCAyLjM0IDUuODJMMyAyMWw0LjQ5LTEuNDhDOC44NyAyMC4xNSAxMC40IDIwLjUgMTIgMjAuNWM1LjUyMyAwIDEwLTQuMDMgMTAtOS41UzE3LjUyMyAyIDEyIDJ6IiBmaWxsPSIjN2M2Y2ZmIi8+PGNpcmNsZSBjeD0iOC41IiBjeT0iMTEiIHI9IjEuNCIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTEiIHI9IjEuNCIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjE1LjUiIGN5PSIxMSIgcj0iMS40IiBmaWxsPSIjZmZmZmZmIi8+PC9zdmc+" width={18} height={18} />
-    <span style={{ color: '#f5f5f5', fontSize: 14, fontWeight: 600 }}>ChatNexus</span>
-  </div>
+```aura width=44 height=44 inline align=center
+<div style={{ display: 'flex', width: 44, height: 44, alignItems: 'center', justifyContent: 'center', background: '#000000', borderRadius: 22, position: 'relative' }}>
+  <svg width="44" height="44" viewBox="0 0 44 44" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <linearGradient id="smb-m-LeetCode" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#ffa116" />
+        <stop offset="30%" stopColor="#2a1903" />
+        <stop offset="60%" stopColor="#fcd34d" />
+        <stop offset="80%" stopColor="#2a1903" />
+        <stop offset="100%" stopColor="#f59e0b" />
+        <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="4s" begin="0.5s" repeatCount="indefinite" />
+      </linearGradient>
+    </defs>
+    <rect x="1.25" y="1.25" width="41.5" height="41.5" rx="20.75" ry="20.75" fill="none" stroke="url(#smb-m-LeetCode)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <rect x="0.25" y="0.25" width="43.5" height="43.5" rx="21.75" ry="21.75" fill="none" stroke="#AAAAAA" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+  <img src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSJub25lIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTEzLjQ4MyAwYTEuMzc0IDEuMzc0IDAgMCAwLS45NjEuNDM4TDcuMTE2IDYuMjI2bC0zLjg1NCA0LjEyNmE1LjI2NiA1LjI2NiAwIDAgMC0xLjIwOSAyLjEwNCA1LjM1IDUuMzUgMCAwIDAtLjEyNS41MTMgNS41MjcgNS41MjcgMCAwIDAgLjA2MiAyLjM2MiA1LjgzIDUuODMgMCAwIDAgLjM0OSAxLjAxNyA1LjkzOCA1LjkzOCAwIDAgMCAxLjI3MSAxLjgxOGw0LjI3NyA0LjE5My4wMzkuMDM4YzIuMjQ4IDIuMTY1IDUuODUyIDIuMTMzIDguMDYzLS4wNzRsMi4zOTYtMi4zOTJjLjU0LS41NC41NC0xLjQxNC4wMDMtMS45NTVhMS4zNzggMS4zNzggMCAwIDAtMS45NTEtLjAwM2wtMi4zOTYgMi4zOTJhMy4wMjEgMy4wMjEgMCAwIDEtNC4yMDUuMDM4bC0uMDItLjAxOS00LjI3Ni00LjE5M2MtLjY1Mi0uNjQtLjk3Mi0xLjQ2OS0uOTQ4LTIuMjYzYTIuNjggMi42OCAwIDAgMSAuMDY2LS41MjMgMi41NDUgMi41NDUgMCAwIDEgLjYxOS0xLjE2NEw5LjEzIDguMTE0YzEuMDU4LTEuMTM0IDMuMjA0LTEuMjcgNC40My0uMjc4bDMuNTAxIDIuODMxYy41OTMuNDggMS40NjEuMzg3IDEuOTQtLjIwN2ExLjM4NCAxLjM4NCAwIDAgMC0uMjA3LTEuOTQzbC0zLjUtMi44MzFjLS44LS42NDctMS43NjYtMS4wNDUtMi43NzQtMS4yMDJsMi4wMTUtMi4xNThBMS4zODQgMS4zODQgMCAwIDAgMTMuNDgzIDB6bS0yLjg2NiAxMi44MTVhMS4zOCAxLjM4IDAgMCAwLTEuMzggMS4zODIgMS4zOCAxLjM4IDAgMCAwIDEuMzggMS4zODJIMjAuNzlhMS4zOCAxLjM4IDAgMCAwIDEuMzgtMS4zODIgMS4zOCAxLjM4IDAgMCAwLTEuMzgtMS4zODJ6IiBmaWxsPSIjRkZBMTE2Ii8+PC9zdmc+" width={20} height={20} />
 </div>
 ```
-
-```aura width=160 height=44 link="https://instagram.com/_jayantpatel_" inline align=center
-<div style={{ display: 'flex', width: 160, height: 44, alignItems: 'center', justifyContent: 'center' }}>
-  <div style={{ display: 'flex', width: 152, height: 44, alignItems: 'center', justifyContent: 'center', background: '#000000', borderRadius: 22, position: 'relative', gap: 7 }}>
-    <svg width="152" height="44" viewBox="0 0 152 44" style={{ position: 'absolute', top: 0, left: 0 }}>
-      <defs>
-        <linearGradient id="smb-grad-Instagram" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#f472b6" />
-          <stop offset="30%" stopColor="#000000" />
-          <stop offset="60%" stopColor="#fb7185" />
-          <stop offset="80%" stopColor="#000000" />
-          <stop offset="100%" stopColor="#e4405f" />
-          <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="4s" begin="1.5s" repeatCount="indefinite" />
-        </linearGradient>
-      </defs>
-      <rect x="1.25" y="1.25" width="149.5" height="41.5" rx="20.75" ry="20.75" fill="none" stroke="url(#smb-grad-Instagram)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-      <rect x="0.25" y="0.25" width="151.5" height="43.5" rx="21.75" ry="21.75" fill="none" stroke="#AAAAAA" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-    <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJpZ0ciIHgxPSIwIiB5MT0iMjQiIHgyPSIyNCIgeTI9IjAiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmVkYTc1Ii8+PHN0b3Agb2Zmc2V0PSI0MCUiIHN0b3AtY29sb3I9IiNmYTdlMWUiLz48c3RvcCBvZmZzZXQ9IjcwJSIgc3RvcC1jb2xvcj0iI2Q2Mjk3NiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzk2MmZiZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgcng9IjYiIGZpbGw9InVybCgjaWdHKSIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjQuMiIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiLz48Y2lyY2xlIGN4PSIxNy4yIiBjeT0iNi44IiByPSIxLjMiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4=" width={18} height={18} />
-    <span style={{ color: '#f5f5f5', fontSize: 14, fontWeight: 600 }}>Instagram</span>
-  </div>
+```aura width=44 height=44 inline align=center
+<div style={{ display: 'flex', width: 44, height: 44, alignItems: 'center', justifyContent: 'center', background: '#000000', borderRadius: 22, position: 'relative' }}>
+  <svg width="44" height="44" viewBox="0 0 44 44" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <linearGradient id="smb-m-ChatNexus" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#7c6cff" />
+        <stop offset="30%" stopColor="#1b1442" />
+        <stop offset="60%" stopColor="#22d3ee" />
+        <stop offset="80%" stopColor="#1b1442" />
+        <stop offset="100%" stopColor="#a78bfa" />
+        <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="4s" begin="1s" repeatCount="indefinite" />
+      </linearGradient>
+    </defs>
+    <rect x="1.25" y="1.25" width="41.5" height="41.5" rx="20.75" ry="20.75" fill="none" stroke="url(#smb-m-ChatNexus)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <rect x="0.25" y="0.25" width="43.5" height="43.5" rx="21.75" ry="21.75" fill="none" stroke="#AAAAAA" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+  <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTEyIDJDNi40NzcgMiAyIDYuMDMgMiAxMWMwIDIuMjEuODggNC4yNCAyLjM0IDUuODJMMyAyMWw0LjQ5LTEuNDhDOC44NyAyMC4xNSAxMC40IDIwLjUgMTIgMjAuNWM1LjUyMyAwIDEwLTQuMDMgMTAtOS41UzE3LjUyMyAyIDEyIDJ6IiBmaWxsPSIjN2M2Y2ZmIi8+PGNpcmNsZSBjeD0iOC41IiBjeT0iMTEiIHI9IjEuNCIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTEiIHI9IjEuNCIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjE1LjUiIGN5PSIxMSIgcj0iMS40IiBmaWxsPSIjZmZmZmZmIi8+PC9zdmc+" width={20} height={20} />
 </div>
 ```
+```aura width=44 height=44 inline align=center
+<div style={{ display: 'flex', width: 44, height: 44, alignItems: 'center', justifyContent: 'center', background: '#000000', borderRadius: 22, position: 'relative' }}>
+  <svg width="44" height="44" viewBox="0 0 44 44" style={{ position: 'absolute', top: 0, left: 0 }}>
+    <defs>
+      <linearGradient id="smb-m-Instagram" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#f472b6" />
+        <stop offset="30%" stopColor="#2e0a16" />
+        <stop offset="60%" stopColor="#fb7185" />
+        <stop offset="80%" stopColor="#2e0a16" />
+        <stop offset="100%" stopColor="#e4405f" />
+        <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="4s" begin="1.5s" repeatCount="indefinite" />
+      </linearGradient>
+    </defs>
+    <rect x="1.25" y="1.25" width="41.5" height="41.5" rx="20.75" ry="20.75" fill="none" stroke="url(#smb-m-Instagram)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <rect x="0.25" y="0.25" width="43.5" height="43.5" rx="21.75" ry="21.75" fill="none" stroke="#AAAAAA" strokeWidth="0.5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+  <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJpZ0ciIHgxPSIwIiB5MT0iMjQiIHgyPSIyNCIgeTI9IjAiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmVkYTc1Ii8+PHN0b3Agb2Zmc2V0PSI0MCUiIHN0b3AtY29sb3I9IiNmYTdlMWUiLz48c3RvcCBvZmZzZXQ9IjcwJSIgc3RvcC1jb2xvcj0iI2Q2Mjk3NiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzk2MmZiZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgcng9IjYiIGZpbGw9InVybCgjaWdHKSIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjQuMiIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiLz48Y2lyY2xlIGN4PSIxNy4yIiBjeT0iNi44IiByPSIxLjMiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4=" width={20} height={20} />
+</div>
+```
+<!-- MOBILE_ICONS_END -->
 
 <!-- -->
 
